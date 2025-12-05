@@ -1,0 +1,501 @@
+loyalty_number,country,city,loyalty_card,clv,enrollment_year
+680168,Canada,Whistler,Nova,27386.15,2018
+799655,Canada,Toronto,Aurora,8542.22,2014
+814112,Canada,Toronto,Aurora,13111.11,2017
+328116,Canada,Toronto,Aurora,13160.34,2013
+200708,Canada,Montreal,Aurora,14862.76,2016
+167491,Canada,Quebec City,Aurora,29874.74,2013
+120635,Canada,Montreal,Nova,24636.97,2015
+169665,Canada,Montreal,Aurora,10676.59,2013
+997395,Canada,Vancouver,Aurora,8650.0,2013
+228273,Canada,Toronto,Nova,8668.61,2016
+653081,Canada,Edmonton,Aurora,10208.93,2012
+239525,Canada,Dawson Creek,Nova,8920.46,2018
+827190,Canada,Vancouver,Nova,9472.97,2013
+898887,Canada,Montreal,Aurora,16468.22,2013
+767175,Canada,Whistler,Aurora,25030.38,2018
+159227,Canada,Edmonton,Nova,9492.34,2016
+531290,Canada,Vancouver,Nova,25360.1,2017
+793328,Canada,London,Nova,10288.92,2017
+805598,Canada,Vancouver,Aurora,13178.43,2018
+999524,Canada,Montreal,Aurora,14325.15,2015
+606600,Canada,Toronto,Aurora,9774.61,2013
+979983,Canada,Vancouver,Aurora,11269.23,2017
+979703,Canada,Thunder Bay,Aurora,9075.77,2014
+266561,Canada,Hull,Aurora,42462.97,2018
+884875,Canada,Tremblant,Aurora,12045.67,2013
+850359,Canada,Montreal,Aurora,15759.62,2015
+579584,Canada,Hull,Aurora,11315.2,2014
+631714,Canada,Victoria,Nova,26197.41,2012
+539760,Canada,Toronto,Nova,28393.33,2016
+475175,Canada,Whistler,Nova,14203.04,2017
+688319,Canada,Montreal,Nova,21892.35,2012
+446096,Canada,Vancouver,Aurora,9575.76,2018
+961965,Canada,Moncton,Aurora,29830.39,2016
+686059,Canada,Montreal,Nova,27064.46,2014
+279693,Canada,Dawson Creek,Aurora,8382.48,2014
+560283,Canada,Vancouver,Nova,12779.9,2015
+689275,Canada,Toronto,Nova,31934.62,2015
+191656,Canada,Trenton,Aurora,33451.79,2018
+395324,Canada,Montreal,Nova,13379.81,2014
+404801,Canada,Trenton,Aurora,9090.27,2018
+585275,Canada,Toronto,Aurora,10004.03,2017
+753994,Canada,Toronto,Nova,9034.31,2012
+286942,Canada,Banff,Nova,11638.67,2017
+525740,Canada,Montreal,Nova,10552.43,2014
+771960,Canada,Whistler,Nova,13865.83,2015
+866455,Canada,Vancouver,Nova,21240.94,2016
+721406,Canada,Hull,Aurora,13995.69,2012
+572505,Canada,Hull,Aurora,9113.69,2018
+394979,Canada,Thunder Bay,Aurora,8888.89,2012
+996086,Canada,Banff,Aurora,9047.12,2016
+464959,Canada,Tremblant,Nova,26197.41,2017
+426223,Canada,Whistler,Aurora,13897.39,2017
+878929,Canada,Toronto,Aurora,9048.98,2018
+618461,Canada,Banff,Nova,8717.56,2015
+168385,Canada,Hull,Aurora,8613.46,2014
+798533,Canada,Vancouver,Aurora,32871.75,2015
+792915,Canada,Vancouver,Nova,10484.92,2016
+380954,Canada,Whistler,Nova,18938.54,2018
+282259,Canada,Montreal,Aurora,25807.06,2013
+936044,Canada,Regina,Nova,16979.8,2013
+516133,Canada,Vancouver,Aurora,11314.24,2014
+237312,Canada,Toronto,Aurora,14158.61,2018
+401824,Canada,Dawson Creek,Aurora,35062.65,2014
+374967,Canada,Halifax,Aurora,41787.9,2016
+129071,Canada,Kingston,Aurora,8750.22,2013
+670215,Canada,Trenton,Aurora,8798.31,2014
+868552,Canada,Banff,Nova,11318.09,2018
+445704,Canada,Montreal,Aurora,15320.37,2013
+535151,Canada,Edmonton,Nova,20216.31,2012
+872079,Canada,Winnipeg,Aurora,10787.12,2017
+250280,Canada,Vancouver,Aurora,8521.74,2016
+927887,Canada,Tremblant,Aurora,8704.28,2015
+892199,Canada,Montreal,Nova,10720.42,2017
+622527,Canada,Kingston,Aurora,10793.76,2016
+556865,Canada,Vancouver,Nova,14886.71,2017
+819315,Canada,Whistler,Aurora,10714.21,2018
+730214,Canada,Sudbury,Aurora,20936.33,2014
+959778,Canada,Montreal,Nova,12105.29,2018
+481590,Canada,Toronto,Nova,21639.84,2018
+742009,Canada,Toronto,Aurora,15265.81,2013
+175804,Canada,Victoria,Aurora,8879.79,2017
+259734,Canada,Victoria,Nova,32450.39,2017
+411586,Canada,Thunder Bay,Nova,18321.24,2016
+216139,Canada,Winnipeg,Aurora,10883.79,2014
+262336,Canada,Montreal,Aurora,8693.65,2013
+682819,Canada,Toronto,Aurora,8608.16,2014
+181607,Canada,Hull,Nova,9657.58,2018
+794480,Canada,Peace River,Nova,14024.36,2017
+350631,Canada,Tremblant,Nova,22325.83,2014
+613860,Canada,Toronto,Nova,16045.11,2018
+803976,Canada,Montreal,Nova,29049.71,2015
+101487,Canada,Montreal,Aurora,14024.36,2012
+787276,Canada,St. John's,Nova,10633.5,2016
+480259,Canada,Vancouver,Nova,15251.58,2017
+627568,Canada,Montreal,Nova,11971.98,2013
+910645,Canada,Toronto,Nova,12902.56,2017
+230693,Canada,Trenton,Nova,14914.53,2013
+295412,Canada,Hull,Aurora,10656.88,2012
+441345,Canada,Toronto,Nova,9402.73,2018
+713465,Canada,Kelowna,Aurora,9112.04,2017
+562501,Canada,Montreal,Nova,9206.43,2018
+705911,Canada,Vancouver,Nova,8709.32,2014
+190405,Canada,Trenton,Aurora,15394.87,2013
+533388,Canada,Kingston,Aurora,17208.06,2013
+699751,Canada,Toronto,Nova,20714.94,2015
+785992,Canada,Fredericton,Nova,10408.97,2016
+429244,Canada,Dawson Creek,Aurora,11763.94,2013
+780298,Canada,Peace River,Aurora,15467.79,2016
+777300,Canada,Montreal,Nova,25464.82,2014
+164017,Canada,Vancouver,Aurora,10529.01,2017
+929707,Canada,Kingston,Nova,8408.31,2018
+989746,Canada,Toronto,Nova,18767.55,2012
+840120,Canada,Halifax,Aurora,8675.99,2014
+206108,Canada,Montreal,Aurora,9129.87,2012
+630338,Canada,Toronto,Nova,22855.61,2015
+478890,Canada,West Vancouver,Aurora,12168.74,2014
+719706,Canada,Montreal,Nova,10208.93,2013
+376144,Canada,London,Aurora,17002.02,2017
+812417,Canada,Toronto,Aurora,10529.01,2014
+955652,Canada,Thunder Bay,Nova,32104.7,2018
+276037,Canada,West Vancouver,Aurora,18943.27,2014
+444366,Canada,Toronto,Aurora,13024.13,2016
+284419,Canada,Winnipeg,Nova,9705.31,2017
+535892,Canada,Vancouver,Nova,9028.31,2014
+966920,Canada,Ottawa,Nova,8575.96,2017
+702269,Canada,Tremblant,Aurora,10656.88,2017
+183692,Canada,Montreal,Nova,14854.2,2018
+430398,Canada,St. John's,Nova,49423.8,2018
+458745,Canada,Vancouver,Aurora,11926.75,2018
+190791,Canada,St. John's,Aurora,8837.33,2016
+131342,Canada,St. John's,Aurora,10581.28,2016
+331697,Canada,Vancouver,Aurora,14435.67,2014
+417240,Canada,Trenton,Nova,39769.56,2013
+345238,Canada,Montreal,Aurora,8408.32,2016
+161045,Canada,Vancouver,Nova,11029.93,2014
+198499,Canada,Moncton,Nova,8874.55,2016
+769669,Canada,Toronto,Nova,8578.36,2017
+714962,Canada,Toronto,Nova,10083.49,2016
+118675,Canada,Toronto,Nova,8708.28,2016
+678991,Canada,Vancouver,Nova,22110.4,2015
+666667,Canada,Toronto,Nova,9036.66,2013
+254097,Canada,Montreal,Nova,10656.88,2018
+647726,Canada,Trenton,Aurora,9667.13,2015
+855530,Canada,Victoria,Aurora,16473.17,2013
+372647,Canada,Dawson Creek,Nova,32227.08,2015
+320980,Canada,Calgary,Nova,10979.1,2017
+434807,Canada,Montreal,Nova,19668.87,2012
+630711,Canada,Fredericton,Aurora,12590.94,2014
+851901,Canada,Regina,Aurora,22315.06,2014
+833197,Canada,Kingston,Nova,8673.59,2015
+790940,Canada,Vancouver,Nova,8404.4,2018
+413659,Canada,Montreal,Aurora,18726.15,2018
+828040,Canada,Ottawa,Aurora,11124.6,2018
+157751,Canada,Trenton,Aurora,20957.61,2015
+856830,Canada,Winnipeg,Aurora,11606.85,2015
+210498,Canada,Vancouver,Nova,9934.87,2013
+655995,Canada,Toronto,Aurora,13265.96,2012
+182785,Canada,West Vancouver,Nova,10426.09,2015
+823567,Canada,Halifax,Aurora,23594.68,2017
+132884,Canada,Regina,Nova,8561.56,2013
+895821,Canada,Montreal,Nova,22118.81,2015
+865855,Canada,Montreal,Nova,38320.82,2014
+152936,Canada,Tremblant,Aurora,8427.17,2012
+350979,Canada,Thunder Bay,Aurora,17223.07,2013
+941882,Canada,Toronto,Aurora,9753.31,2014
+813868,Canada,Ottawa,Aurora,8421.52,2018
+880402,Canada,Calgary,Aurora,32269.85,2018
+157704,Canada,Whistler,Aurora,13104.3,2014
+175711,Canada,Toronto,Aurora,8456.96,2015
+187838,Canada,Winnipeg,Aurora,30591.61,2017
+204424,Canada,Halifax,Aurora,21283.64,2014
+826589,Canada,Toronto,Aurora,13270.94,2015
+255320,Canada,Kingston,Aurora,33473.35,2015
+179042,Canada,Montreal,Aurora,9546.82,2017
+380001,Canada,Toronto,Aurora,36057.54,2013
+248138,Canada,Montreal,Nova,8617.55,2016
+929302,Canada,Halifax,Aurora,11533.48,2014
+662380,Canada,Halifax,Aurora,8658.86,2014
+101895,Canada,Ottawa,Nova,24543.2,2013
+426981,Canada,Toronto,Aurora,8573.46,2015
+842770,Canada,Winnipeg,Nova,9890.21,2017
+665100,Canada,Kingston,Aurora,8873.2,2013
+182235,Canada,Whistler,Aurora,14031.7,2016
+271675,Canada,Whistler,Nova,44856.11,2017
+362823,Canada,Vancouver,Aurora,8478.3,2018
+394941,Canada,Whistler,Nova,12780.28,2016
+123420,Canada,Vancouver,Aurora,9540.92,2015
+267306,Canada,Victoria,Aurora,26416.25,2015
+644017,Canada,Toronto,Nova,37111.66,2012
+162155,Canada,Peace River,Aurora,21531.33,2015
+496686,Canada,Toronto,Aurora,8663.36,2017
+231080,Canada,Montreal,Nova,36860.73,2016
+750153,Canada,St. John's,Aurora,27789.69,2014
+779159,Canada,Quebec City,Aurora,9031.21,2013
+580592,Canada,Montreal,Aurora,8925.63,2013
+516674,Canada,Victoria,Nova,9333.33,2013
+732813,Canada,Ottawa,Aurora,16979.8,2014
+941683,Canada,Tremblant,Aurora,12383.53,2014
+770759,Canada,Vancouver,Nova,22041.86,2014
+332409,Canada,Regina,Nova,8470.04,2012
+265975,Canada,Whistler,Nova,11513.36,2012
+400844,Canada,Montreal,Nova,27287.5,2014
+763224,Canada,Montreal,Nova,8759.59,2018
+330870,Canada,Montreal,Nova,12780.28,2018
+776453,Canada,Trenton,Aurora,12547.43,2014
+482169,Canada,Dawson Creek,Nova,10487.74,2014
+699281,Canada,Trenton,Aurora,26200.83,2017
+912128,Canada,Edmonton,Aurora,8982.85,2017
+781797,Canada,Vancouver,Nova,8888.14,2018
+392335,Canada,Vancouver,Aurora,10171.48,2014
+521252,Canada,Winnipeg,Aurora,10722.06,2015
+735666,Canada,Vancouver,Aurora,8835.16,2013
+550575,Canada,Vancouver,Aurora,9369.64,2018
+710364,Canada,Vancouver,Aurora,10004.03,2014
+738431,Canada,Halifax,Nova,18745.4,2014
+396867,Canada,Toronto,Nova,14827.91,2018
+543862,Canada,Vancouver,Nova,8849.69,2012
+795840,Canada,London,Aurora,11436.43,2018
+288735,Canada,Hull,Aurora,8776.36,2016
+561981,Canada,Montreal,Nova,12590.94,2017
+200802,Canada,Halifax,Nova,8561.56,2017
+321748,Canada,Toronto,Nova,8653.56,2013
+561307,Canada,Vancouver,Nova,32467.66,2018
+670606,Canada,Trenton,Aurora,8489.84,2015
+288384,Canada,Toronto,Nova,36897.8,2015
+468380,Canada,Halifax,Nova,9868.6,2018
+220139,Canada,Calgary,Nova,15182.28,2015
+153439,Canada,Montreal,Aurora,8621.19,2018
+549982,Canada,West Vancouver,Aurora,8717.05,2017
+257194,Canada,Vancouver,Nova,46770.95,2018
+120192,Canada,Vancouver,Aurora,9701.03,2013
+434965,Canada,Winnipeg,Aurora,8414.08,2018
+994940,Canada,Vancouver,Nova,21034.02,2014
+965482,Canada,Whistler,Nova,8720.46,2017
+160779,Canada,Montreal,Aurora,10706.67,2017
+852253,Canada,Montreal,Nova,9403.96,2017
+284362,Canada,Vancouver,Aurora,10056.51,2016
+278164,Canada,Toronto,Aurora,19435.63,2013
+512169,Canada,Moncton,Aurora,20096.89,2014
+111022,Canada,Winnipeg,Nova,14635.45,2013
+701617,Canada,Montreal,Aurora,8888.88,2016
+950437,Canada,Toronto,Aurora,8634.36,2013
+965713,Canada,Toronto,Aurora,22103.51,2018
+456095,Canada,Winnipeg,Nova,9806.22,2016
+829316,Canada,Quebec City,Aurora,14065.3,2012
+844046,Canada,Toronto,Nova,8512.13,2018
+670131,Canada,Regina,Aurora,23813.52,2015
+665454,Canada,Toronto,Nova,17786.28,2018
+423228,Canada,Toronto,Aurora,11638.67,2014
+369229,Canada,Victoria,Nova,15435.69,2014
+110262,Canada,Edmonton,Aurora,9427.68,2018
+169247,Canada,Halifax,Nova,32021.4,2018
+229265,Canada,Toronto,Aurora,13107.93,2012
+530098,Canada,Edmonton,Nova,9339.34,2013
+187758,Canada,Trenton,Nova,8835.16,2018
+575145,Canada,Toronto,Aurora,9217.13,2014
+618409,Canada,Toronto,Aurora,9123.91,2016
+309041,Canada,Montreal,Aurora,36695.91,2015
+586870,Canada,Vancouver,Nova,8543.25,2016
+422204,Canada,Hull,Aurora,9267.92,2013
+139974,Canada,West Vancouver,Aurora,8738.4,2018
+105335,Canada,West Vancouver,Nova,11611.95,2014
+155348,Canada,Vancouver,Aurora,22647.22,2016
+341728,Canada,Montreal,Aurora,8628.3,2013
+852012,Canada,Vancouver,Aurora,13197.93,2014
+222102,Canada,Quebec City,Aurora,10330.44,2012
+840135,Canada,Montreal,Nova,9752.7,2018
+437251,Canada,Trenton,Nova,9732.58,2017
+806008,Canada,Toronto,Nova,8997.04,2017
+225576,Canada,Sudbury,Aurora,11378.89,2018
+933259,Canada,Winnipeg,Nova,15519.67,2018
+619404,Canada,Victoria,Aurora,9657.58,2016
+813352,Canada,Dawson Creek,Aurora,28393.33,2014
+192994,Canada,Banff,Aurora,13171.01,2014
+699397,Canada,Fredericton,Aurora,9640.53,2012
+499128,Canada,Halifax,Aurora,9031.21,2014
+670002,Canada,Tremblant,Aurora,19837.31,2012
+763591,Canada,Toronto,Nova,8496.36,2015
+102376,Canada,Sudbury,Aurora,12765.78,2018
+405318,Canada,Ottawa,Aurora,10506.88,2014
+684491,Canada,Toronto,Aurora,10487.74,2016
+796484,Canada,Edmonton,Nova,15147.93,2015
+624407,Canada,Montreal,Nova,15470.6,2014
+248461,Canada,Toronto,Aurora,8689.82,2012
+254230,Canada,Montreal,Aurora,12948.4,2013
+694942,Canada,Tremblant,Nova,12168.74,2014
+542296,Canada,Toronto,Nova,11315.2,2013
+399704,Canada,Whistler,Aurora,11315.2,2017
+968842,Canada,Toronto,Aurora,22056.0,2014
+672308,Canada,Kingston,Aurora,9661.1,2013
+170211,Canada,Calgary,Nova,8544.41,2012
+716533,Canada,Toronto,Aurora,9112.04,2014
+937512,Canada,Fredericton,Nova,35862.99,2017
+396267,Canada,Montreal,Aurora,8845.71,2013
+137850,Canada,Vancouver,Aurora,20096.89,2013
+442695,Canada,Toronto,Nova,23228.24,2018
+145988,Canada,Ottawa,Nova,9051.71,2016
+992488,Canada,Peace River,Aurora,10808.07,2015
+585420,Canada,Toronto,Nova,9951.71,2017
+764595,Canada,Victoria,Nova,18708.76,2015
+989429,Canada,Tremblant,Nova,8874.55,2012
+264690,Canada,Toronto,Nova,9656.21,2015
+863459,Canada,Vancouver,Aurora,13780.49,2016
+788001,Canada,Vancouver,Aurora,13450.96,2016
+678858,Canada,Toronto,Nova,11665.1,2016
+974777,Canada,Halifax,Nova,8940.58,2014
+188136,Canada,London,Aurora,16705.1,2012
+334997,Canada,Quebec City,Nova,15673.14,2012
+592034,Canada,Vancouver,Nova,8819.02,2018
+295327,Canada,Vancouver,Aurora,12731.95,2012
+415332,Canada,Montreal,Nova,31920.77,2016
+885682,Canada,Toronto,Nova,8714.92,2016
+184959,Canada,Dawson Creek,Nova,21522.95,2016
+530880,Canada,Dawson Creek,Aurora,30763.26,2013
+319387,Canada,Quebec City,Nova,10114.99,2015
+753814,Canada,Kingston,Aurora,8658.86,2015
+213841,Canada,Banff,Nova,12252.6,2013
+973070,Canada,Toronto,Aurora,9880.39,2014
+353455,Canada,Toronto,Nova,46611.87,2014
+749883,Canada,Vancouver,Nova,10314.52,2015
+576878,Canada,Edmonton,Nova,8550.39,2013
+239605,Canada,Toronto,Nova,18089.8,2014
+961978,Canada,Vancouver,Nova,10148.42,2014
+489628,Canada,Vancouver,Nova,8708.28,2017
+492505,Canada,Toronto,Aurora,19927.64,2013
+862212,Canada,Toronto,Nova,8838.09,2017
+858222,Canada,Toronto,Aurora,10127.77,2018
+750199,Canada,Whistler,Nova,21418.36,2015
+539739,Canada,Toronto,Aurora,10970.13,2018
+703109,Canada,West Vancouver,Aurora,15506.93,2014
+191044,Canada,Victoria,Nova,21423.64,2014
+455758,Canada,Toronto,Aurora,10357.51,2017
+909328,Canada,Montreal,Nova,13883.33,2016
+406810,Canada,Toronto,Nova,15797.99,2016
+319947,Canada,Thunder Bay,Aurora,18939.51,2014
+242304,Canada,Dawson Creek,Aurora,12682.25,2013
+906715,Canada,Regina,Nova,8392.62,2018
+252271,Canada,Toronto,Aurora,17497.52,2016
+247050,Canada,Winnipeg,Nova,8750.64,2012
+421458,Canada,Montreal,Nova,9613.61,2012
+397947,Canada,Vancouver,Aurora,8935.27,2013
+696096,Canada,Quebec City,Nova,14663.2,2016
+632816,Canada,Tremblant,Aurora,8709.85,2014
+368062,Canada,Montreal,Nova,8488.56,2016
+210734,Canada,Vancouver,Aurora,8512.13,2016
+307049,Canada,Toronto,Aurora,9007.43,2014
+717359,Canada,Montreal,Nova,14666.23,2018
+150004,Canada,London,Nova,10168.27,2012
+855381,Canada,Whistler,Nova,10058.74,2017
+969938,Canada,Kingston,Aurora,14260.91,2012
+661411,Canada,Toronto,Aurora,20096.89,2012
+128587,Canada,Toronto,Nova,19834.2,2017
+954293,Canada,Kingston,Aurora,11373.99,2018
+329826,Canada,Toronto,Aurora,9778.73,2014
+602275,Canada,Toronto,Aurora,13623.62,2017
+482922,Canada,Vancouver,Aurora,21205.38,2018
+642323,Canada,Toronto,Aurora,52811.49,2017
+594200,Canada,Ottawa,Aurora,15563.37,2018
+917798,Canada,Toronto,Nova,9638.07,2013
+103151,Canada,Vancouver,Aurora,32613.69,2013
+695987,Canada,Montreal,Aurora,21850.35,2017
+445599,Canada,Winnipeg,Aurora,15487.44,2018
+707754,Canada,Vancouver,Aurora,9421.1,2016
+470450,Canada,Halifax,Aurora,12157.33,2013
+782284,Canada,Montreal,Aurora,8447.89,2018
+528226,Canada,Halifax,Aurora,19160.99,2014
+211625,Canada,Kingston,Nova,8471.29,2013
+384010,Canada,Winnipeg,Nova,9555.17,2018
+302839,Canada,West Vancouver,Aurora,11895.18,2014
+830975,Canada,Toronto,Aurora,8470.04,2017
+332430,Canada,Vancouver,Aurora,9747.99,2016
+364049,Canada,Vancouver,Nova,13367.87,2013
+721973,Canada,London,Aurora,11905.07,2014
+258184,Canada,Ottawa,Aurora,8382.48,2014
+375540,Canada,Whistler,Nova,13736.13,2012
+959821,Canada,Montreal,Nova,9312.59,2013
+467175,Canada,Toronto,Nova,11982.42,2017
+523897,Canada,Quebec City,Nova,12157.33,2013
+606004,Canada,Winnipeg,Aurora,26338.59,2018
+553396,Canada,Vancouver,Nova,8417.0,2016
+843233,Canada,Ottawa,Aurora,8441.67,2013
+116238,Canada,Regina,Nova,25464.82,2018
+191869,Canada,Tremblant,Aurora,9209.41,2014
+921777,Canada,Regina,Aurora,23594.68,2014
+919285,Canada,Vancouver,Aurora,10484.92,2012
+565452,Canada,Vancouver,Aurora,8649.18,2012
+701235,Canada,Vancouver,Aurora,8590.33,2016
+840021,Canada,Halifax,Nova,8391.13,2012
+754042,Canada,Charlottetown,Nova,15417.73,2013
+525508,Canada,Ottawa,Nova,12759.28,2018
+495253,Canada,Whistler,Nova,66025.75,2015
+483274,Canada,Toronto,Aurora,32227.08,2015
+933682,Canada,Calgary,Aurora,11833.77,2018
+649918,Canada,Toronto,Nova,10656.88,2018
+726873,Canada,Moncton,Nova,28328.47,2015
+396471,Canada,Toronto,Aurora,17476.64,2013
+203772,Canada,Dawson Creek,Nova,25807.06,2014
+400224,Canada,Toronto,Nova,12819.1,2015
+681961,Canada,Montreal,Nova,11611.95,2015
+937228,Canada,Vancouver,Aurora,12734.21,2013
+308362,Canada,Halifax,Aurora,15673.14,2013
+440642,Canada,Fredericton,Nova,15512.25,2013
+817613,Canada,Toronto,Nova,9422.97,2014
+423336,Canada,Quebec City,Nova,14040.96,2017
+917585,Canada,Regina,Aurora,8658.86,2018
+792103,Canada,Toronto,Aurora,13891.74,2018
+121856,Canada,Regina,Nova,22658.54,2017
+988552,Canada,Winnipeg,Aurora,11981.98,2014
+645712,Canada,Fredericton,Nova,26016.53,2012
+966797,Canada,Edmonton,Nova,10937.18,2014
+883002,Canada,Montreal,Aurora,9551.17,2013
+992930,Canada,Quebec City,Nova,8779.09,2013
+788870,Canada,Halifax,Aurora,10097.2,2013
+777875,Canada,Toronto,Aurora,8496.35,2017
+614000,Canada,Victoria,Aurora,13989.85,2016
+296095,Canada,Vancouver,Aurora,20604.02,2018
+196240,Canada,Toronto,Nova,13117.52,2015
+512471,Canada,Montreal,Aurora,35444.31,2015
+112863,Canada,Vancouver,Aurora,16107.19,2016
+288530,Canada,Montreal,Nova,13552.78,2015
+514042,Canada,Montreal,Aurora,9837.51,2017
+380262,Canada,Vancouver,Nova,22217.97,2014
+494206,Canada,Winnipeg,Nova,9935.17,2014
+287266,Canada,Fredericton,Aurora,15485.8,2013
+855635,Canada,Fredericton,Aurora,14635.45,2015
+537990,Canada,Vancouver,Nova,9536.34,2015
+555947,Canada,Toronto,Aurora,9371.77,2017
+565876,Canada,Toronto,Aurora,9486.6,2016
+644265,Canada,Toronto,Aurora,19160.99,2015
+671803,Canada,Victoria,Nova,44468.02,2015
+358792,Canada,Calgary,Nova,8714.92,2014
+818881,Canada,Winnipeg,Nova,11009.13,2018
+686196,Canada,Hull,Nova,9656.76,2016
+383826,Canada,Toronto,Nova,9407.45,2015
+618302,Canada,Regina,Nova,8500.12,2012
+276484,Canada,Trenton,Aurora,14962.37,2018
+277826,Canada,West Vancouver,Nova,17103.79,2012
+671115,Canada,Toronto,Aurora,22217.97,2014
+189822,Canada,Edmonton,Aurora,10179.72,2012
+331598,Canada,Dawson Creek,Aurora,8621.0,2013
+817298,Canada,Montreal,Aurora,21418.36,2018
+672819,Canada,Trenton,Nova,8828.93,2018
+932526,Canada,London,Aurora,10570.79,2017
+984429,Canada,Banff,Aurora,16936.27,2012
+759017,Canada,Vancouver,Nova,8838.09,2016
+643300,Canada,Victoria,Aurora,43026.52,2017
+311692,Canada,Vancouver,Nova,9048.98,2018
+295561,Canada,Vancouver,Aurora,22337.16,2016
+194480,Canada,Whistler,Aurora,19338.53,2018
+127279,Canada,Hull,Aurora,11131.57,2013
+117053,Canada,Vancouver,Aurora,15118.9,2014
+664493,Canada,Vancouver,Aurora,11513.16,2017
+767366,Canada,Montreal,Aurora,73225.96,2017
+240760,Canada,St. John's,Nova,13115.41,2016
+618523,Canada,Trenton,Aurora,9939.26,2015
+595658,Canada,Halifax,Nova,10960.94,2013
+243455,Canada,Edmonton,Aurora,9597.47,2017
+294278,Canada,West Vancouver,Aurora,8661.74,2013
+656036,Canada,Montreal,Aurora,14439.8,2016
+604461,Canada,Toronto,Nova,15362.35,2013
+952602,Canada,Winnipeg,Aurora,16261.17,2017
+749212,Canada,Hull,Nova,8879.79,2017
+873426,Canada,Toronto,Nova,14808.06,2017
+606214,Canada,Sudbury,Aurora,12723.15,2013
+152276,Canada,Toronto,Nova,14195.36,2015
+212209,Canada,Hull,Nova,12731.95,2015
+815541,Canada,Regina,Aurora,8675.99,2016
+921624,Canada,Winnipeg,Nova,22399.13,2018
+870120,Canada,Whistler,Nova,27789.69,2015
+643507,Canada,Toronto,Nova,23594.68,2017
+659781,Canada,Toronto,Nova,12550.88,2016
+216666,Canada,Thunder Bay,Aurora,20370.77,2013
+549598,Canada,Toronto,Nova,13057.17,2017
+121737,Canada,Toronto,Nova,8960.28,2016
+277375,Canada,Toronto,Aurora,19582.47,2014
+758789,Canada,Dawson Creek,Nova,19504.47,2017
+607565,Canada,Thunder Bay,Aurora,41787.9,2013
+725962,Canada,Vancouver,Aurora,10515.97,2018
+261468,Canada,Vancouver,Aurora,9429.63,2013
+768415,Canada,Vancouver,Aurora,15641.26,2016
+249693,Canada,Toronto,Nova,11638.9,2012
+140735,Canada,Hull,Aurora,10056.51,2014
+212707,Canada,Toronto,Aurora,9696.55,2012
+572812,Canada,Vancouver,Aurora,8646.55,2016
+549200,Canada,Vancouver,Nova,13530.03,2013
+958915,Canada,Kingston,Aurora,16798.86,2018
+860206,Canada,Halifax,Nova,13268.79,2017
+146090,Canada,Quebec City,Nova,10484.92,2018
+894478,Canada,Edmonton,Nova,11473.48,2013
+773571,Canada,Fredericton,Nova,22658.54,2017
+951546,Canada,Halifax,Nova,10914.2,2017
+115852,Canada,Ottawa,Nova,40688.53,2017
+296566,Canada,Vancouver,Nova,10978.78,2017
+770524,Canada,Toronto,Nova,9227.57,2018
+376572,Canada,Victoria,Nova,9624.94,2013
+144977,Canada,Vancouver,Nova,10963.96,2012
+685518,Canada,Calgary,Nova,18042.48,2017
+355126,Canada,Victoria,Aurora,8378.36,2016
+126581,Canada,Quebec City,Aurora,10546.66,2015
+947763,Canada,Montreal,Nova,17822.56,2018

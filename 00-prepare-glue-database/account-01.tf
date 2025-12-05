@@ -14,6 +14,13 @@ resource "aws_s3_object" "members_data" {
   source = "${path.module}/../dataset/members.parquet"
 }
 
+# Seed audience data for lookalike modeling (Session 04)
+resource "aws_s3_object" "seed_audience_data" {
+  bucket = aws_s3_bucket.data_bucket_account_1.id
+  key    = "lookalike-modeling/seed/seed_audience.jsonl"
+  source = "${path.module}/../dataset/seed_audience.jsonl"
+}
+
 resource "aws_glue_catalog_database" "database_account_1" {
   name = "aws-clean-rooms-lab"
 

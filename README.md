@@ -78,6 +78,10 @@ The following are some terminologies we will use in this lab.
 
    In this session, we will explore AWS Clean Rooms Differential Privacy and experience how differential privacy can be applied to data collaboration.
 
+1. **[Lookalike Modeling for Advertising Audiences](/04-lookalike-modeling)**
+
+   In this session, we will use AWS Clean Rooms ML to create lookalike audiences. Learn how advertisers can expand their targeting reach by finding similar users in a publisher's audience—without sharing raw customer data.
+
 1. **Cryptographic Computing for Clean Rooms (C3R)**
 
    *TBC*

@@ -29,3 +29,11 @@ output "members_table" {
 output "flight_history_table" {
   value = aws_glue_catalog_table.flight_history_table
 }
+
+output "publisher_engagement_table" {
+  value = aws_glue_catalog_table.publisher_engagement_table
+}
+
+output "seed_audience_s3_key" {
+  value = aws_s3_object.seed_audience_data.key
+}

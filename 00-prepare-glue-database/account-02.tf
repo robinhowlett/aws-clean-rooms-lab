@@ -108,3 +108,74 @@ resource "aws_glue_catalog_table" "flight_history_table" {
     }
   }
 }
+
+# Publisher engagement data for lookalike modeling (Session 04)
+resource "aws_s3_object" "publisher_engagement_data" {
+  provider = aws.account_2
+
+  bucket = aws_s3_bucket.data_bucket_account_2.id
+  key    = "publisher/engagement/publisher_engagement.parquet"
+  source = "${path.module}/../dataset/publisher_engagement.parquet"
+}
+
+resource "aws_glue_catalog_table" "publisher_engagement_table" {
+  provider = aws.account_2
+
+  name          = "publisher_engagement"
+  database_name = aws_glue_catalog_database.database_account_2.name
+
+  storage_descriptor {
+    location      = "s3://${aws_s3_bucket.data_bucket_account_2.id}/publisher/engagement/"
+    input_format  = "org.apache.hadoop.hive.ql.io.parquet.MapredParquetInputFormat"
+    output_format = "org.apache.hadoop.hive.ql.io.parquet.MapredParquetOutputFormat"
+
+    ser_de_info {
+      serialization_library = "org.apache.hadoop.hive.ql.io.parquet.serde.ParquetHiveSerDe"
+    }
+
+    columns {
+      name = "user_id"
+      type = "string"
+    }
+
+    columns {
+      name = "item_id"
+      type = "string"
+    }
+
+    columns {
+      name = "timestamp"
+      type = "string"
+    }
+
+    columns {
+      name = "interaction_type"
+      type = "string"
+    }
+
+    columns {
+      name = "content_category"
+      type = "string"
+    }
+
+    columns {
+      name = "device_type"
+      type = "string"
+    }
+
+    columns {
+      name = "time_spent_seconds"
+      type = "bigint"
+    }
+
+    columns {
+      name = "engagement_score"
+      type = "bigint"
+    }
+
+    columns {
+      name = "interaction_id"
+      type = "string"
+    }
+  }
+}
