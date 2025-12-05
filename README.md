@@ -106,3 +106,67 @@ The following are some terminologies we will use in this lab.
 1. **Cryptographic Computing for Clean Rooms (C3R)**
 
    *TBC*
+
+---
+
+## 🚀 Clean Rooms ML Extension (Proposal)
+
+**NEW!** This repository includes a comprehensive proposal for extending the lab with **AWS Clean Rooms ML** examples focused on **advertising and privacy-preserving machine learning**.
+
+### Proposed ML Sessions
+
+The extension would add 6 new sessions demonstrating real-world advertising use cases:
+
+1. **Session 04: Lookalike Audience Modeling**
+   - Find similar customers without sharing data
+   - AWS-managed lookalike algorithm
+   - Up to 36% accuracy improvement
+
+2. **Session 05: Custom Advertising Models (BYOM)**
+   - Bring Your Own Model for ad targeting
+   - Purchase prediction, churn modeling, LTV estimation
+   - 34% increase in detail page view rate (real case study)
+
+3. **Session 06: Synthetic Data Generation**
+   - Privacy-enhancing synthetic datasets
+   - Train ML models without exposing real records
+   - Membership inference attack protection
+
+4. **Session 07: Multi-Touch Attribution**
+   - Cross-publisher attribution modeling
+   - Privacy-safe customer journey analysis
+   - Shapley value computation
+
+5. **Session 08: Privacy-Safe Audience Segmentation**
+   - K-means clustering in Clean Rooms
+   - Federated customer segmentation
+   - Activation-ready segments
+
+6. **Session 09: Amazon Marketing Cloud (AMC) Integration**
+   - Combine CRM data with Amazon Ads insights
+   - Custom lookalike with AMC data
+   - Amazon DSP campaign activation
+
+### Key Features
+
+- ✅ **Privacy-First**: Differential privacy, synthetic data, k-anonymity
+- ✅ **Production-Ready**: Complete CDK stacks with sample code
+- ✅ **Real Use Cases**: Based on AWS customer success stories
+- ✅ **End-to-End**: From data upload to campaign activation
+- ✅ **Comprehensive**: ML models, privacy testing, evaluation metrics
+
+### Documentation
+
+📖 **[Clean Rooms ML Proposal](CLEAN_ROOMS_ML_PROPOSAL.md)** - Complete proposal with architectures, use cases, and implementation plan
+
+💻 **[ML Implementation Guide](ML_IMPLEMENTATION_GUIDE.md)** - Concrete code examples for CDK stacks, ML models, and privacy configurations
+
+### Get Involved
+
+This is a proposal for community feedback! If you're interested in:
+- Advertising use cases for Clean Rooms ML
+- Privacy-preserving machine learning
+- Custom modeling for ad tech
+- Real-world implementation examples
+
+Please review the proposal and provide feedback via issues or pull requests!
